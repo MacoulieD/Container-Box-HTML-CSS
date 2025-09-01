@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#caja1{
+    border: solid 20px;
+    width: 300px;
+    height: 200px;
+    padding: 20px;
+    
+}
+#caja1 img{
+    width: 300px;
+    height: 200px;   
+}
+#caja2{
+    border: solid 20px;
+    width: 300px;
+    height: 200px;
+    padding: 20px;
+}
+#caja2 img{
+    width: 300px;
+    height: 200px;
+}
+#contenedor{
+    display: flex;
+}
+
+
+#caja3 {
+    border: solid 20px;
+    width: 300px;
+    height: 200px;
+    padding: 20px;
+    border-collapse: collapse;
+}
+
+#caja3 table{
+    border: solid 1px black;
+    width: 300px;
+    height: 200px;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+.naranja{
+    background-color: rgb(218, 168, 76);
+}
+
+#caja3 {
+    display: flex;
+}
+
